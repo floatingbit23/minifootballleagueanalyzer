@@ -63,6 +63,6 @@ scratch/
 *.zip
 
 # GSD (Get Shit Done) AI Skill files
-.planning
-.planning/*
+# .planning
+# .planning/*
 
